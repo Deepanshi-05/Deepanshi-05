@@ -14,19 +14,24 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-\<!-- ==================== HEADER ==================== -->
 
-\<div align="center">
+## Hi there 👋
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi%20There!%20I](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=Hi%20There!%20I)'m%20Deepanshi&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
+<!-- ==================== HEADER ==================== -->
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer;Building+Backend+Systems+%26+Developer+Tools;Exploring+AI+Engineering+%26+Machine+Learning;Turning+Ideas+Into+Real-World+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Developer;Building+Backend+Systems+%26+Developer+Tools;Exploring+AI+Engineering+%26+Machine+Learning;Turning+Ideas+Into+Real-World+Solutions)" alt="Typing SVG" /> \</a>
+<div align="center">
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi%20There!%20I'm%20Deepanshi&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
 
-\<img src="[https://komarev.com/ghpvc/?username=Deepanshi-05&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=Deepanshi-05\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile views" />
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer;Building+Backend+Systems+%26+Developer+Tools;Exploring+AI+Engineering+%26+Machine+Learning;Turning+Ideas+Into+Real-World+Solutions" alt="Typing SVG" />
+</a>
 
-\</div>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Deepanshi-05&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
+
+</div>
 
 ---
 
