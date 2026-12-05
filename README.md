@@ -39,10 +39,8 @@ Here are some ideas to get you started:
 
 I'm a software developer passionate about building useful applications, intelligent developer tools and reliable backend systems.
 
-- 🔭 Currently working on **Source Code Analysis & AI-driven Documentation**
-- 🌱 Exploring **AI Engineering, Machine Learning and System Design**
-- 💻 Interested in **Backend Engineering, Full Stack Development and Automation**
-- ⚙️ Working with **Java, Spring Boot, Python and JavaScript/TypeScript**
+- 💻 Interested in **Backend Engineering, Full Stack Development and Automation and Exploring AI/LLM integration.**
+- ⚙️ Working with **Java, Spring Boot, Liferay and JavaScript/TypeScript/Python**
 - 🎯 Focused on writing maintainable code and solving real-world problems.
 - 🤝 Open to collaborating on interesting software and AI projects.
 
