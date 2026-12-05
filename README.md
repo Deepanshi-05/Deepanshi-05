@@ -44,29 +44,29 @@ I'm a software developer passionate about building useful applications, intellig
 
 ## Tech Stack
 
-\<div align="center">
+<div align="center">
 
 ### Languages
 
-\<img src="[https://skillicons.dev/icons?i=java,python,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=java,python,cpp,js,ts\&theme=dark)" />
+<img src="[https://skillicons.dev/icons?i=java,python,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=java,python,cpp,js,ts\&theme=dark)" />
 
 ### Backend & Frontend
 
-\<img src="[https://skillicons.dev/icons?i=spring,react,nodejs,html,css&theme=dark](https://skillicons.dev/icons?i=spring,react,nodejs,html,css\&theme=dark)" />
+<img src="[https://skillicons.dev/icons?i=spring,react,nodejs,html,css&theme=dark](https://skillicons.dev/icons?i=spring,react,nodejs,html,css\&theme=dark)" />
 
 ### Database & Tools
 
-\<img src="[https://skillicons.dev/icons?i=postgres,redis,docker,git,github,maven,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,redis,docker,git,github,maven,vscode\&theme=dark)" />
+<img src="[https://skillicons.dev/icons?i=postgres,redis,docker,git,github,maven,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,redis,docker,git,github,maven,vscode\&theme=dark)" />
 
-\</div>
+</div>
 
 ---
 
 ## What I'm Building
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
 ### 🔍 Source Code Analyzer
 
@@ -74,8 +74,8 @@ Building a repository analysis tool that extracts structured information from so
 
 **Focus:** Java, Python, AST Parsing, JSON, AI Integration
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
 ### ⚡ TaskFlow
 
@@ -83,61 +83,61 @@ Developing a backend-focused task management application with authentication, ro
 
 **Focus:** Java, Spring Boot, JDBC, PostgreSQL, Redis, JWT
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Deepanshi-05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Deepanshi-05\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Deepanshi-05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Deepanshi-05\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Deepanshi-05&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Deepanshi-05\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Deepanshi-05&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Deepanshi-05\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\<br/>
+<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Deepanshi-05&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Deepanshi-05\&theme=tokyonight\&hide_border=true)" />
+<img width="70%" src="[https://streak-stats.demolab.com?user=Deepanshi-05&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Deepanshi-05\&theme=tokyonight\&hide_border=true)" />
 
-\</div>
+</div>
 
 ---
 
 ## Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Deepanshi-05&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Deepanshi-05\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Deepanshi-05&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Deepanshi-05\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
 
-\</div>
+</div>
 
 ---
 
 ## Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Deepanshi-05](https://github.com/Deepanshi-05)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="[https://github.com/Deepanshi-05](https://github.com/Deepanshi-05)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/deepanshi-singh-67b51424b/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/deepanshi-singh-67b51424b/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-\<a href="mailto\:sabrandeepanshi232gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="mailto\:sabrandeepanshi232gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 **"Great software is built by solving meaningful problems, one line of code at a time."**
 
-\</div>
+</div>
 
-\<!-- ==================== FOOTER ==================== -->
+<!-- ==================== FOOTER ==================== -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
 
-\</div>
+</div>
 
 ## 🧠 Engineering Interests
 
