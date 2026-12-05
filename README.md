@@ -27,10 +27,6 @@ Here are some ideas to get you started:
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer;Building+Backend+Systems+%26+Developer+Tools;Exploring+AI+Engineering+%26+Machine+Learning;Turning+Ideas+Into+Real-World+Solutions" alt="Typing SVG" />
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Deepanshi-05&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
-
 </div>
 
 ---
